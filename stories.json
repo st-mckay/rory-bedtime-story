@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Silver Fern Valley",
+    "rhyme_scheme": "ABCB",
+    "verses": [
+      "The sun dipped down behind the hills,\nThe sky turned soft and blue,\nWhile Rory walked along the path,\nThrough patches of cool dew.",
+      "Psittaco chirped a sleepy song,\nHigh up in Nia's wing,\nAs Tilly led the quiet group,\nTo hear the valley sing.",
+      "Then Benny made a cozy spot,\nBeneath a leafy tree,\nAnd Ricky tucked his feet right in,\nAs happy as could be.",
+      "Now Nia soared across the clouds,\nTo watch the silver night,\nWhile softly glowing fireflies\nGave off a cozy light.",
+      "And Rory gave a tiny yawn,\nAnd curled up warm and deep,\nWhile all the softly shining stars\nSmiled down to help him sleep.",
+      "The quiet world was fast asleep,\nBeneath the silver moon,\nSo close your eyes and rest your head,\nA new day's coming soon."
+    ],
+    "id": "2026-11-30-082646",
+    "date_raw": "2026-11-30",
+    "date": "Monday, November 30, 2026",
+    "month_group": "Nov-26",
+    "timestamp": "2026-11-30T08:26:46.036032",
+    "model": "gemini-3.5-flash"
+  },
+  {
     "title": "Rory and the Silver Clover Glen",
     "verses": [
       "The sun dipped away past the top of the hill,\nA whisper of wind drifted over the trees,\nAnd Rory stepped out where the valley was still,\nTo gather his friends in the evening breeze.",
