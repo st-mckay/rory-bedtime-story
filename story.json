@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Glowing Bedtime Ferns",
-  "rhyme_scheme": "AABB",
+  "title": "Rory and the Soft Silver Hill",
+  "rhyme_scheme": "ABCB",
   "verses": [
-    "The sun faded down past the tall purple hill,\nThe valley was warm and the night air was still.\nThen Rory walked softly to find a good spot,\nWhere evening was cozy and no longer hot.",
-    "Soft leaves fluttered down on a cushion of moss,\nWhere branches stretched over to wander across.\nTilly tucked close by a smooth silver tree,\nBenny yawned deeply as slow as could be.",
-    "Then Ricky stopped bouncing to rest in the shade,\nHe curled near the flowers that bloomed in the glade.\nPsittaco fluttered to nest in a fold,\nAway from the breezes that whispered so cold.",
-    "Nia flew down from the starlight above,\nWrapping her wings in a blanket of love.\nGlowing blue fireflies floated around,\nDancing in loops near the sleep-covered ground.",
-    "The stars started shining so big and so bright,\nFilling the woods with a soft golden light.\nRory breathed slowly and let his eyes close,\nSnuggled up tight from his nose to his toes.",
-    "All of the friends drifted off to their dreams,\nSleeping so sound by the twinkling streams.\nSoftly the night whispered sweet sleep to all,\nDown in the grove where the pale shadows fall."
+    "The silver moon began to rise\nAbove the misty hill,\nWhere Rory walked with quiet steps,\nAnd all the woods were still.",
+    "Then Ricky hopped along the path\nTo find a leafy bed,\nWhile Nia swooped down from the sky\nAnd rested near his head.",
+    "Now Benny stretched his long, long neck\nAcross the quiet stream,\nWhile Tilly curled beneath a fern\nTo start a gentle dream.",
+    "High up above in leafy boughs,\nPsittaco made a nest,\nAnd chirped a little bedtime song\nTo help his friends to rest.",
+    "Then Rory yawned and closed his eyes\nBeneath the glowing light,\nAs gentle breezes softly blew\nTo wish the world goodnight.",
+    "The stars were twinkling high above,\nThe night was calm and deep,\nAnd all the friends together lay,\nFast, fast and sound asleep."
   ],
-  "id": "2026-12-01-082252",
-  "date_raw": "2026-12-01",
-  "date": "Tuesday, December 01, 2026",
+  "id": "2026-12-02-082233",
+  "date_raw": "2026-12-02",
+  "date": "Wednesday, December 02, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-01T08:22:52.594337",
+  "timestamp": "2026-12-02T08:22:33.498972",
   "model": "gemini-3.5-flash"
 }
