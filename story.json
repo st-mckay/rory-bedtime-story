@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Soft Silver Hill",
-  "rhyme_scheme": "ABCB",
+  "title": "Rory and the Starlit Cedar Grove",
   "verses": [
-    "The silver moon began to rise\nAbove the misty hill,\nWhere Rory walked with quiet steps,\nAnd all the woods were still.",
-    "Then Ricky hopped along the path\nTo find a leafy bed,\nWhile Nia swooped down from the sky\nAnd rested near his head.",
-    "Now Benny stretched his long, long neck\nAcross the quiet stream,\nWhile Tilly curled beneath a fern\nTo start a gentle dream.",
-    "High up above in leafy boughs,\nPsittaco made a nest,\nAnd chirped a little bedtime song\nTo help his friends to rest.",
-    "Then Rory yawned and closed his eyes\nBeneath the glowing light,\nAs gentle breezes softly blew\nTo wish the world goodnight.",
-    "The stars were twinkling high above,\nThe night was calm and deep,\nAnd all the friends together lay,\nFast, fast and sound asleep."
+    "The moon is rising in the west,\nAbove the sleepy cedar tree,\nRory prepares to take a rest,\nBeside the quiet, calm debris.",
+    "Tilly is resting on the ground,\nWhile Benny stretches out his back,\nThey do not make a single sound,\nAlong the dusty, silver track.",
+    "Nia is flying in the sky,\nTo keep a watch upon the glade,\nPsittaco watches from up high,\nWithin the cool and leafy shade.",
+    "Ricky is tuckered out and still,\nHe curls up close to Rory now,\nThey rest upon the grassy hill,\nBeneath a low and bending bough.",
+    "The stars are blinking in the night,\nAbove the forest dark and deep,\nThey wash the woods in golden light,\nAs all the friends begin to sleep.",
+    "The world is calm and very still,\nWith shadows dancing on the floor,\nAcross the valley and the hill,\nUntil the sun will shine once more."
   ],
-  "id": "2026-12-02-082233",
-  "date_raw": "2026-12-02",
-  "date": "Wednesday, December 02, 2026",
+  "rhyme_scheme": "ABAB",
+  "id": "2026-12-03-082156",
+  "date_raw": "2026-12-03",
+  "date": "Thursday, December 03, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-02T08:22:33.498972",
-  "model": "gemini-3.5-flash"
+  "timestamp": "2026-12-03T08:21:56.860352",
+  "model": "gemini-3.1-flash-lite"
 }

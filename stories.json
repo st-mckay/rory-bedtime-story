@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Starlit Cedar Grove",
+    "verses": [
+      "The moon is rising in the west,\nAbove the sleepy cedar tree,\nRory prepares to take a rest,\nBeside the quiet, calm debris.",
+      "Tilly is resting on the ground,\nWhile Benny stretches out his back,\nThey do not make a single sound,\nAlong the dusty, silver track.",
+      "Nia is flying in the sky,\nTo keep a watch upon the glade,\nPsittaco watches from up high,\nWithin the cool and leafy shade.",
+      "Ricky is tuckered out and still,\nHe curls up close to Rory now,\nThey rest upon the grassy hill,\nBeneath a low and bending bough.",
+      "The stars are blinking in the night,\nAbove the forest dark and deep,\nThey wash the woods in golden light,\nAs all the friends begin to sleep.",
+      "The world is calm and very still,\nWith shadows dancing on the floor,\nAcross the valley and the hill,\nUntil the sun will shine once more."
+    ],
+    "rhyme_scheme": "ABAB",
+    "id": "2026-12-03-082156",
+    "date_raw": "2026-12-03",
+    "date": "Thursday, December 03, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-03T08:21:56.860352",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
     "title": "Rory and the Soft Silver Hill",
     "rhyme_scheme": "ABCB",
     "verses": [
