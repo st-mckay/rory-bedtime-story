@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Starlit Cedar Grove",
+  "title": "Rory and the Starlight Cedar Woods",
+  "rhyme_scheme": "ABCB",
   "verses": [
-    "The moon is rising in the west,\nAbove the sleepy cedar tree,\nRory prepares to take a rest,\nBeside the quiet, calm debris.",
-    "Tilly is resting on the ground,\nWhile Benny stretches out his back,\nThey do not make a single sound,\nAlong the dusty, silver track.",
-    "Nia is flying in the sky,\nTo keep a watch upon the glade,\nPsittaco watches from up high,\nWithin the cool and leafy shade.",
-    "Ricky is tuckered out and still,\nHe curls up close to Rory now,\nThey rest upon the grassy hill,\nBeneath a low and bending bough.",
-    "The stars are blinking in the night,\nAbove the forest dark and deep,\nThey wash the woods in golden light,\nAs all the friends begin to sleep.",
-    "The world is calm and very still,\nWith shadows dancing on the floor,\nAcross the valley and the hill,\nUntil the sun will shine once more."
+    "The sun drifted down past the top of the hill,\nAnd shadowed the cedar wood trees,\nWhere Rory walked slowly to look at the stars,\nThat danced in the soft evening breeze.",
+    "High up in the branches, Nia flew down,\nTo point to a lantern-fly light,\nWhere Psittaco chirped from a nest in the leaves,\nAnd welcomed the peaceful new night.",
+    "Then Ricky ran over to sit in the shade,\nAnd patted a patch on the ground,\nWhile Benny leaned back with a satisfied sigh,\nAnd listened to every small sound.",
+    "And Tilly laid down in the cool, gentle moss,\nBeside where the river ran slow,\nShe smiled at the sky as the shiny stars gleamed,\nWith cozy and golden-bright glow.",
+    "Then Psittaco snuggled in Nia's warm wing,\nAs safe as a creature could be,\nWhile Rory curled up by the trunk of an oak,\nBelow the tall dark cedar tree.",
+    "The forest was silent, the night was so calm,\nThe sleepy friends closed all their eyes,\nWhile dreams drifted down from the shimmering stars,\nThat shone in the blue midnight skies."
   ],
-  "rhyme_scheme": "ABAB",
-  "id": "2026-12-03-082156",
-  "date_raw": "2026-12-03",
-  "date": "Thursday, December 03, 2026",
+  "id": "2026-12-04-082143",
+  "date_raw": "2026-12-04",
+  "date": "Friday, December 04, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-03T08:21:56.860352",
-  "model": "gemini-3.1-flash-lite"
+  "timestamp": "2026-12-04T08:21:43.464627",
+  "model": "gemini-3.5-flash"
 }
