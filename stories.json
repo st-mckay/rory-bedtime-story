@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Velvet Clover Knoll",
+    "rhyme_scheme": "ABAB",
+    "verses": [
+      "The sun dipped low behind the hill,\nThe velvet clover gleamed with dew,\nAs Rory walked so sweet and still,\nBeneath an arch of dusky blue.",
+      "And Tilly brought a sleepy sigh,\nTo Benny resting near the mound,\nWhile quiet shadows floated by,\nAcross the soft and mossy ground.",
+      "Then Nia floated through the air,\nTo settle near a leafy tree,\nAnd Ricky curled without a care,\nAs calm and quiet as could be.",
+      "And Psittaco began to peep,\nA tiny tune of starry night,\nTo help them drift away to sleep,\nBeneath the pale and silver light.",
+      "Then Rory made a cozy nest,\nOf fragrant ferns and clover green,\nWhere everyone could gently rest,\nIn such a peaceful, quiet scene.",
+      "The crickets hummed a sleepy song,\nThe stars shone down with golden gleam,\nAs dreamland carried them along,\nTo find a sweet and cozy dream."
+    ],
+    "id": "2026-12-05-082209",
+    "date_raw": "2026-12-05",
+    "date": "Saturday, December 05, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-05T08:22:09.651594",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Starlight Cedar Woods",
     "rhyme_scheme": "ABCB",
     "verses": [
