@@ -1,6 +1,24 @@
 [
   {
     "title": "Rory and the Velvet Clover Knoll",
+    "verses": [
+      "The moon climbed up softly to silver the trees,\nWhile branches swung low in the whispering breeze.\nThen Rory stepped out on a pathway of blue,\nWhere petals were glistening, sprinkled with dew.",
+      "Nia swooped down with a shimmering glow,\nWhile Benny stepped soft in the valley below.\nThey greeted the stars as they started to wake,\nTo mirror their light on the slumbering lake.",
+      "Ricky curled up in a velvety nest,\nReady and happy to settle and rest.\nThen Tilly nudged closer to soften the ground,\nWhere silence and comfort were easily found.",
+      "Psittaco nestled in Nia's warm wing,\nTo listen as crickets began now to sing.\nThe shadows grew long as the clover lay still,\nAnd twilight washed over the sheltering hill.",
+      "Rory yawned wide with a deep, happy sigh,\nAs sleepy clouds drifted across the dark sky.\nHe curled in the center to cuddle them near,\nWith nothing to worry and nothing to fear.",
+      "The stars in the heavens were sparkling bright,\nTo tuck all the dinosaurs into the night.\nWith dreams floating softly and breathing so deep,\nThen Rory and all of his friends fell asleep."
+    ],
+    "rhyme_scheme": "AABB",
+    "id": "2026-12-06-082214",
+    "date_raw": "2026-12-06",
+    "date": "Sunday, December 06, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-06T08:22:14.548774",
+    "model": "gemini-3.8-flash"
+  },
+  {
+    "title": "Rory and the Velvet Clover Knoll",
     "rhyme_scheme": "ABAB",
     "verses": [
       "The sun dipped low behind the hill,\nThe velvet clover gleamed with dew,\nAs Rory walked so sweet and still,\nBeneath an arch of dusky blue.",
