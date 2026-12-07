@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Petal Drift Lagoon",
+    "verses": [
+      "The golden sun was sinking low,\nThe velvet sky turned dark and blue,\nThe sleepy shadows began to grow,\nAs Rory walked with footsteps true.",
+      "Where water blossoms gently glide,\nThe drifting petals softly gleam,\nFlew Nia along the grassy side,\nAbove the quiet, winding stream.",
+      "Beside the shore stood Benny near,\nWhile Ricky paused his playful race,\nThe ripples whispered soft and clear,\nAround their peaceful resting place.",
+      "Then Tilly found a mossy bed,\nAnd Psittaco prepared to rest,\nShe gently bowed her sleepy head,\nAbove a cozy leafy nest.",
+      "Now Rory gave a yawn so deep,\nAnd curled his tail beneath the skies,\nThe world was turning toward its sleep,\nAs drowsiness fell on his eyes.",
+      "The silver moon was shining bright,\nAcross the calm and silent land,\nThe stars blinked on with gentle light,\nAnd Rory dreamed upon the sand."
+    ],
+    "rhyme_scheme": "ABAB",
+    "id": "2026-12-07-082415",
+    "date_raw": "2026-12-07",
+    "date": "Monday, December 07, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-07T08:24:15.438900",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Velvet Clover Knoll",
     "verses": [
       "The moon climbed up softly to silver the trees,\nWhile branches swung low in the whispering breeze.\nThen Rory stepped out on a pathway of blue,\nWhere petals were glistening, sprinkled with dew.",
