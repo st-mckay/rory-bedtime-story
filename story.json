@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Petal Drift Lagoon",
+  "title": "Rory and the Cozy Cushion Ferns",
+  "rhyme_scheme": "AABB",
   "verses": [
-    "The golden sun was sinking low,\nThe velvet sky turned dark and blue,\nThe sleepy shadows began to grow,\nAs Rory walked with footsteps true.",
-    "Where water blossoms gently glide,\nThe drifting petals softly gleam,\nFlew Nia along the grassy side,\nAbove the quiet, winding stream.",
-    "Beside the shore stood Benny near,\nWhile Ricky paused his playful race,\nThe ripples whispered soft and clear,\nAround their peaceful resting place.",
-    "Then Tilly found a mossy bed,\nAnd Psittaco prepared to rest,\nShe gently bowed her sleepy head,\nAbove a cozy leafy nest.",
-    "Now Rory gave a yawn so deep,\nAnd curled his tail beneath the skies,\nThe world was turning toward its sleep,\nAs drowsiness fell on his eyes.",
-    "The silver moon was shining bright,\nAcross the calm and silent land,\nThe stars blinked on with gentle light,\nAnd Rory dreamed upon the sand."
+    "The sun tucked away in a blanket of red,\nAnd Rory decided it was time for his bed.\nThe forest grew quiet, the breeze started low,\nAs stars up above gave a warm amber glow.",
+    "Then Tilly walked over to rest near the stream,\nTo curl in the grass for a wonderful dream.\nAnd Benny yawned wide as he lay on the ground,\nAnd cuddled right down with a pillow-like sound.",
+    "Then Nia flew softly to join from the sky,\nAnd folded her wings as the evening went by.\nAnd Ricky stopped running and stretched in the shade,\nTo join all his friends in the sleepy green glade.",
+    "Psittaco hopped up to a cozy warm nest,\nTucked under a leaf for a night full of rest.\nThen Rory looked round at the friends in the deep,\nAnd smiled as the world was beginning to sleep.",
+    "The night-crickets sang a slow lullaby song,\nWhile gentle night breezes came drifting along.\nThe leaves whispered low as the glowing moon shone,\nAnd nobody ever was sleeping alone.",
+    "Now Rory closed eyes with a sigh and a smile,\nTo rest in the quiet and stay for a while.\nSo goodnight to forest, and goodnight to sky,\nAs dreamland floats gently and softly goes by."
   ],
-  "rhyme_scheme": "ABAB",
-  "id": "2026-12-07-082415",
-  "date_raw": "2026-12-07",
-  "date": "Monday, December 07, 2026",
+  "id": "2026-12-08-082312",
+  "date_raw": "2026-12-08",
+  "date": "Tuesday, December 08, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-07T08:24:15.438900",
-  "model": "gemini-3.8-flash"
+  "timestamp": "2026-12-08T08:23:12.213528",
+  "model": "gemini-3.5-flash"
 }
