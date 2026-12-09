@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Silver Blossom Trail",
+    "verses": [
+      "The sun dipped low behind the peak,\nThe forest turned a misty blue,\nAs Rory went to gently seek,\nA trail of blossoms damp with dew.",
+      "And Nia circled in the sky,\nTo watch the path begin to glow,\nWhile Ricky bounded, quick and spry,\nThen slowed his steps to walk below.",
+      "Along the moss did Tilly tread,\nWith Psittaco atop her horn,\nTo find a leafy silver bed,\nAnd rest until the golden morn.",
+      "When Benny knelt upon the hill,\nHis heavy shoulders made a wall,\nThe evening breeze was calm and still,\nAs dusk began to softly fall.",
+      "Now Rory snuggled in the ring,\nTo share the velvet mossy space,\nBeneath the shelter of a wing,\nEach friend had found a resting place.",
+      "The shining stars began to gleam,\nAbove the valley wide and deep,\nAnd Rory drifted to a dream,\nAs all the world was fast asleep."
+    ],
+    "rhyme_scheme": "ABAB",
+    "id": "2026-12-09-082231",
+    "date_raw": "2026-12-09",
+    "date": "Wednesday, December 09, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-09T08:22:31.406350",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Cozy Cushion Ferns",
     "rhyme_scheme": "AABB",
     "verses": [
