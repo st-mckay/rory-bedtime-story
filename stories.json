@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Pillow Moss Pond",
+    "rhyme_scheme": "AABB",
+    "verses": [
+      "The evening was quiet, the shadows were long,\nA cricket began with a slumbering song.\nAnd Rory walked down to the edge of the pond,\nWhere hills were asleep in the valley beyond.",
+      "Through air full of twilight did Nia descend,\nTo swoop near the shore with a welcoming friend.\nWhile Ricky crept up through the tall golden reed,\nAnd softly slowed down from his scurrying speed.",
+      "Then Tilly smoothed patches of velvety green,\nThe prettiest moss that the forest had seen.\nAnd Benny stepped close with a rumble so deep,\nTo help all the wanderers settle to sleep.",
+      "Now Psittaco chirped from a nest in the fern,\nTo watch the bright stars as they started to burn.\nThe water was still as a mirror of blue,\nAll sprinkled with drops of the glistening dew.",
+      "Then Rory curled down in the middle so snug,\nThe moss wrapped around like a comforting rug.\nHis eyelids grew heavy, his breathing was slow,\nBeneath the sweet moon with its silvery glow.",
+      "The pond was at rest as the sleepy breeze sighed,\nAnd dreams drifted down on a velvet-soft tide.\nGood night to the water, good night to the sky,\nAs Rory sleeps warm to a soft lullaby."
+    ],
+    "id": "2026-12-10-082259",
+    "date_raw": "2026-12-10",
+    "date": "Thursday, December 10, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-10T08:22:59.458556",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Silver Blossom Trail",
     "verses": [
       "The sun dipped low behind the peak,\nThe forest turned a misty blue,\nAs Rory went to gently seek,\nA trail of blossoms damp with dew.",
