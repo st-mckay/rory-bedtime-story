@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Starfall Haven",
+    "rhyme_scheme": "ABAB",
+    "verses": [
+      "The sun tucked away in a blanket of pink,\nAs shadows grew long on the hill,\nAnd Rory leaned over the water to drink,\nWhere ripples were glassy and still.",
+      "Then Tilly stepped softly across the cool ground,\nWith Benny right close at her side,\nThey listened to hear every slumbering sound,\nAcross the green valley so wide.",
+      "And Nia came gliding down out of the sky,\nTo rest on a moss-covered log,\nWhile Ricky stopped bouncing and let out a sigh,\nTo look through the silver-blue fog.",
+      "Then Psittaco chirped with a sleepy delight,\nAnd nestled on Rory's warm crest,\nA glow in the reeds made the haven so bright,\nTo welcome them into their rest.",
+      "The friends gathered close in the soft clover bed,\nBeneath the pale glow of the moon,\nAnd Rory laid down his big, slumbering head,\nWhile night hummed a slow, drowsy tune.",
+      "The stars twinkled soft in the branches above,\nTo guide every dreamer to sleep,\nWrapped up in the comfort of friendship and love,\nThey drifted in slumber so deep."
+    ],
+    "id": "2026-12-11-082121",
+    "date_raw": "2026-12-11",
+    "date": "Friday, December 11, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-11T08:21:21.305351",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Pillow Moss Pond",
     "rhyme_scheme": "AABB",
     "verses": [
