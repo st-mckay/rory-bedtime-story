@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Lavender Hill",
+    "rhyme_scheme": "AABB",
+    "verses": [
+      "The sun dipped away as the evening grew still,\nAnd Rory stepped softly atop the blue hill.\nThe lavender blossoms were purple and sweet,\nLike pillows of velvet beneath his green feet.",
+      "Above in the branches came Nia to glide,\nWith Psittaco resting along by her side.\nThen Ricky jumped down from a moss-covered stone,\nContent that he never would wander alone.",
+      "Now Benny stepped forward with gentle delight,\nAnd hummed a soft lullaby into the night.\nThen Tilly brought leaves that were fragrant and dried,\nTo tuck near the hollow where dreamers could hide.",
+      "The fireflies danced in a circle of gold,\nWith warm little flickers so bright to behold.\nAnd Rory breathed out with a comforting sigh,\nBeneath the dark blue of the welcoming sky.",
+      "Then Psittaco tucked in a blossom so deep,\nWhile Benny and Tilly were drifting to sleep.\nAnd Nia smoothed feathers to settle and rest,\nWhile Ricky curled close in a velvety nest.",
+      "The starlight shone down on the dinosaur crew,\nAnd coated the heather in drops of fresh dew.\nNow Rory closed eyes as the sleepy winds blow,\nGoodnight to the hill and its lavender glow."
+    ],
+    "id": "2026-12-12-082124",
+    "date_raw": "2026-12-12",
+    "date": "Saturday, December 12, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-12T08:21:24.701929",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Starfall Haven",
     "rhyme_scheme": "ABAB",
     "verses": [
