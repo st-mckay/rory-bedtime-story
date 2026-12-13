@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Velvet Clover Glade",
+    "verses": [
+      "The sun tumbled down past the crest of the hill,\nThe clover grew fragrant and deep,\nThe valley was gentle and wonderfully still,\nAs Rory was ready to sleep.",
+      "High over the treetops did Nia descend,\nTo guide all the travelers home,\nWhile Tilly arrived as a comforting friend,\nWith no further reason to roam.",
+      "Then Ricky slowed down with a sleepy delight,\nWhile Psittaco found a warm nest,\nThe shadows grew tall in the hush of the night,\nTo give all the travelers rest.",
+      "Then Benny stepped into the center with care,\nAnd rested his long, heavy head,\nA pillow of blossoms was waiting right there,\nTo make a magnificent bed.",
+      "Near Benny and Tilly lay Rory so snug,\nSurrounded by mosses and bark,\nWrapped up in the clover just like a warm hug,\nAway from the chill of the dark.",
+      "The stars twinkled soft in the velvet blue sky,\nWhile night hummed a magical song,\nAnd Rory shut gently each slumbering eye,\nWhere dreams would go drifting along."
+    ],
+    "rhyme_scheme": "ABAB",
+    "id": "2026-12-13-082131",
+    "date_raw": "2026-12-13",
+    "date": "Sunday, December 13, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-13T08:21:31.625755",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Lavender Hill",
     "rhyme_scheme": "AABB",
     "verses": [

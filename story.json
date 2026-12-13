@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Lavender Hill",
-  "rhyme_scheme": "AABB",
+  "title": "Rory and the Velvet Clover Glade",
   "verses": [
-    "The sun dipped away as the evening grew still,\nAnd Rory stepped softly atop the blue hill.\nThe lavender blossoms were purple and sweet,\nLike pillows of velvet beneath his green feet.",
-    "Above in the branches came Nia to glide,\nWith Psittaco resting along by her side.\nThen Ricky jumped down from a moss-covered stone,\nContent that he never would wander alone.",
-    "Now Benny stepped forward with gentle delight,\nAnd hummed a soft lullaby into the night.\nThen Tilly brought leaves that were fragrant and dried,\nTo tuck near the hollow where dreamers could hide.",
-    "The fireflies danced in a circle of gold,\nWith warm little flickers so bright to behold.\nAnd Rory breathed out with a comforting sigh,\nBeneath the dark blue of the welcoming sky.",
-    "Then Psittaco tucked in a blossom so deep,\nWhile Benny and Tilly were drifting to sleep.\nAnd Nia smoothed feathers to settle and rest,\nWhile Ricky curled close in a velvety nest.",
-    "The starlight shone down on the dinosaur crew,\nAnd coated the heather in drops of fresh dew.\nNow Rory closed eyes as the sleepy winds blow,\nGoodnight to the hill and its lavender glow."
+    "The sun tumbled down past the crest of the hill,\nThe clover grew fragrant and deep,\nThe valley was gentle and wonderfully still,\nAs Rory was ready to sleep.",
+    "High over the treetops did Nia descend,\nTo guide all the travelers home,\nWhile Tilly arrived as a comforting friend,\nWith no further reason to roam.",
+    "Then Ricky slowed down with a sleepy delight,\nWhile Psittaco found a warm nest,\nThe shadows grew tall in the hush of the night,\nTo give all the travelers rest.",
+    "Then Benny stepped into the center with care,\nAnd rested his long, heavy head,\nA pillow of blossoms was waiting right there,\nTo make a magnificent bed.",
+    "Near Benny and Tilly lay Rory so snug,\nSurrounded by mosses and bark,\nWrapped up in the clover just like a warm hug,\nAway from the chill of the dark.",
+    "The stars twinkled soft in the velvet blue sky,\nWhile night hummed a magical song,\nAnd Rory shut gently each slumbering eye,\nWhere dreams would go drifting along."
   ],
-  "id": "2026-12-12-082124",
-  "date_raw": "2026-12-12",
-  "date": "Saturday, December 12, 2026",
+  "rhyme_scheme": "ABAB",
+  "id": "2026-12-13-082131",
+  "date_raw": "2026-12-13",
+  "date": "Sunday, December 13, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-12T08:21:24.701929",
+  "timestamp": "2026-12-13T08:21:31.625755",
   "model": "gemini-3.8-flash"
 }
