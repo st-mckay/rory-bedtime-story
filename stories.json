@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Quiet Ripple Cove",
+    "verses": [
+      "The sun tumbled down in the west with a sigh,\nThe ripples were gentle and cool,\nWhere Rory walked over the smooth mossy stones,\nTo sit by a quiet tide pool.",
+      "And Benny lay down in the powdery dunes,\nTo make a wide hollow to rest,\nWhile Tilly smoothed out all the rushes and reeds,\nTo weave a soft dinosaur nest.",
+      "Now Ricky stopped bounding across the wet sand,\nAnd let his long tail gently sway,\nWhile Psittaco curled by a smooth silver shell,\nTo finish their frolic and play.",
+      "Then Nia flew down from the lavender sky,\nWith wings gliding silent and slow,\nShe circled above where the tide turned away,\nTo watch the calm water below.",
+      "Then Rory curled down in the velvety sand,\nBeneath the pale glow of the moon,\nWhile gentle night breezes blew over the bay,\nTo hum them a sweet little tune.",
+      "The water grew still as the stars came awake,\nTo blanket the cove in soft light,\nAnd Rory closed both of his eyes with a smile,\nTo dream through the star-sprinkled night."
+    ],
+    "rhyme_scheme": "ABCB",
+    "id": "2026-12-14-082129",
+    "date_raw": "2026-12-14",
+    "date": "Monday, December 14, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-14T08:21:29.949339",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Velvet Clover Glade",
     "verses": [
       "The sun tumbled down past the crest of the hill,\nThe clover grew fragrant and deep,\nThe valley was gentle and wonderfully still,\nAs Rory was ready to sleep.",
