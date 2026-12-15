@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Sleepy Star-Fern Bower",
+    "verses": [
+      "The sun dipped away past the rim of the hill,\nThe forest was quiet and deep.\nThe evening grew hazy and peacefully still,\nAs Rory prepared for his sleep.",
+      "Across the wide valley did Nia float low,\nWhile Ricky walked soft through the glade.\nThe evening was lit by a lavender glow,\nWhere beds of sweet clover were made.",
+      "Then Tilly swept petals of silver and green,\nTo cushion a cozy retreat.\nThe loveliest meadow that ever was seen,\nWhere blossoms were gentle and sweet.",
+      "Then Benny lay down on the velvety grass,\nAnd welcomed the cool of the night.\nWhile Psittaco watched the gold fireflies pass,\nThat floated with shimmering light.",
+      "Then Rory curled close as the shadows drew near,\nAnd rested his chin on the ground.\nWith everyone safe in the moonlight so clear,\nAnd quiet and peace all around.",
+      "The stars in the sky gave a welcoming gleam,\nTo whisper that night had begun.\nAs Rory was drifting away in a dream,\nTill morning brought back the warm sun."
+    ],
+    "rhyme_scheme": "ABAB",
+    "id": "2026-12-15-082211",
+    "date_raw": "2026-12-15",
+    "date": "Tuesday, December 15, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-15T08:22:11.560714",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Quiet Ripple Cove",
     "verses": [
       "The sun tumbled down in the west with a sigh,\nThe ripples were gentle and cool,\nWhere Rory walked over the smooth mossy stones,\nTo sit by a quiet tide pool.",
