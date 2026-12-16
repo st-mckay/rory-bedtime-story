@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Silver Pebble Shore",
+    "verses": [
+      "The twilight was purple and painted the hill,\nThe breeze in the branches was quiet and still.\nThen Rory walked down to the shore of the bay,\nTo wash all the dust of the daylight away.",
+      "High over the water flew Nia with care,\nTo see if a haven was waiting down there.\nAnd Ricky raced past on the soft sandy ground,\nDelighted with every sweet treasure he found.",
+      "Then Benny stepped slow with a comforting tread,\nAnd offered his tail as a wonderful bed.\nWhile Psittaco chirped from a nest in the green,\nThe coziest hammock that ever was seen.",
+      "Then Tilly arrived with a bundle of reeds,\nTo tuck in her friends for their slumbering needs.\nThe water was humming a lullaby low,\nAs stars in the ocean began a soft glow.",
+      "Then Rory curled up in a circle of friends,\nTo wait for the peace that the starry night sends.\nThey nestled together beneath the cool sky,\nWhile warm little ripples went whispering by.",
+      "The pebbles were smooth and the shadows were deep,\nAnd one after another was drifting to sleep.\nGoodnight to the shore and the slumbering sea,\nAs peaceful and happy as dinos can be."
+    ],
+    "rhyme_scheme": "AABB",
+    "id": "2026-12-16-082347",
+    "date_raw": "2026-12-16",
+    "date": "Wednesday, December 16, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-16T08:23:47.778198",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Sleepy Star-Fern Bower",
     "verses": [
       "The sun dipped away past the rim of the hill,\nThe forest was quiet and deep.\nThe evening grew hazy and peacefully still,\nAs Rory prepared for his sleep.",
