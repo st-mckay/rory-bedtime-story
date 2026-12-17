@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Silver Pebble Shore",
+  "title": "Rory and the Velvet Clover Hollow",
+  "rhyme_scheme": "ABAB",
   "verses": [
-    "The twilight was purple and painted the hill,\nThe breeze in the branches was quiet and still.\nThen Rory walked down to the shore of the bay,\nTo wash all the dust of the daylight away.",
-    "High over the water flew Nia with care,\nTo see if a haven was waiting down there.\nAnd Ricky raced past on the soft sandy ground,\nDelighted with every sweet treasure he found.",
-    "Then Benny stepped slow with a comforting tread,\nAnd offered his tail as a wonderful bed.\nWhile Psittaco chirped from a nest in the green,\nThe coziest hammock that ever was seen.",
-    "Then Tilly arrived with a bundle of reeds,\nTo tuck in her friends for their slumbering needs.\nThe water was humming a lullaby low,\nAs stars in the ocean began a soft glow.",
-    "Then Rory curled up in a circle of friends,\nTo wait for the peace that the starry night sends.\nThey nestled together beneath the cool sky,\nWhile warm little ripples went whispering by.",
-    "The pebbles were smooth and the shadows were deep,\nAnd one after another was drifting to sleep.\nGoodnight to the shore and the slumbering sea,\nAs peaceful and happy as dinos can be."
+    "The moon is awake in the velvet blue night,\nAs Rory walks down to the clover below.\nThe silver leaves shimmer with delicate light,\nAnd gentle night breezes begin now to blow.",
+    "Then Ricky jumps in with a skip and a leap,\nWhile Nia glides down from the branches above.\nThey gather sweet blossoms to help them all sleep,\nSafe under the skies that are watching with love.",
+    "Now Benny steps softly across the cool ground,\nAnd Tilly brings moss from the side of the hill.\nThe forest is resting without any sound,\nThe waters are resting and silvery still.",
+    "Then Psittaco curls in a feather-soft nest,\nWhile Rory lies down on the carpet of green.\nThe dinosaurs know it is time now to rest,\nBeneath the most wonderful sky ever seen.",
+    "The warm starry breeze whispers soft through the air,\nAs Tilly yawns wide with a nod of her head.\nThe friends share a cuddle with comforting care,\nAll safe and tucked in on their velvety bed.",
+    "The shadows grow long as the sleepy stars gleam,\nAnd Rory lets go with a gentle soft sigh.\nThe meadow is wrapped in a beautiful dream,\nBeneath the calm hush of the slumbering sky."
   ],
-  "rhyme_scheme": "AABB",
-  "id": "2026-12-16-082347",
-  "date_raw": "2026-12-16",
-  "date": "Wednesday, December 16, 2026",
+  "id": "2026-12-17-082147",
+  "date_raw": "2026-12-17",
+  "date": "Thursday, December 17, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-16T08:23:47.778198",
+  "timestamp": "2026-12-17T08:21:47.366353",
   "model": "gemini-3.8-flash"
 }

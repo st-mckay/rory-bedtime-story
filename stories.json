@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Velvet Clover Hollow",
+    "rhyme_scheme": "ABAB",
+    "verses": [
+      "The moon is awake in the velvet blue night,\nAs Rory walks down to the clover below.\nThe silver leaves shimmer with delicate light,\nAnd gentle night breezes begin now to blow.",
+      "Then Ricky jumps in with a skip and a leap,\nWhile Nia glides down from the branches above.\nThey gather sweet blossoms to help them all sleep,\nSafe under the skies that are watching with love.",
+      "Now Benny steps softly across the cool ground,\nAnd Tilly brings moss from the side of the hill.\nThe forest is resting without any sound,\nThe waters are resting and silvery still.",
+      "Then Psittaco curls in a feather-soft nest,\nWhile Rory lies down on the carpet of green.\nThe dinosaurs know it is time now to rest,\nBeneath the most wonderful sky ever seen.",
+      "The warm starry breeze whispers soft through the air,\nAs Tilly yawns wide with a nod of her head.\nThe friends share a cuddle with comforting care,\nAll safe and tucked in on their velvety bed.",
+      "The shadows grow long as the sleepy stars gleam,\nAnd Rory lets go with a gentle soft sigh.\nThe meadow is wrapped in a beautiful dream,\nBeneath the calm hush of the slumbering sky."
+    ],
+    "id": "2026-12-17-082147",
+    "date_raw": "2026-12-17",
+    "date": "Thursday, December 17, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-17T08:21:47.366353",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Silver Pebble Shore",
     "verses": [
       "The twilight was purple and painted the hill,\nThe breeze in the branches was quiet and still.\nThen Rory walked down to the shore of the bay,\nTo wash all the dust of the daylight away.",
