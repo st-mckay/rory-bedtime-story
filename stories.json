@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Starflower Dell",
+    "verses": [
+      "The twilight came softly across the wide world,\nThe breeze in the valley was still,\nWhen Rory led everyone down to the dell,\nBeneath the great curve of the hill.",
+      "Above them sailed Nia on wide silver wings,\nShe circled the canopy high,\nThen guided them down to a blanket of leaves,\nAs twilight washed over the sky.",
+      "And Ricky bounced softly to help gather moss,\nWhile Psittaco chirped from a nest,\nThey tucked in the edges with gentle green ferns,\nTo make a sweet hollow to rest.",
+      "Then Benny lay down with a comforting sigh,\nAnd blanketed all of the ground,\nWhile Tilly smoothed patches of clover and fern,\nAnd curled in a circle so round.",
+      "Now Rory stepped into the heart of the ring,\nThe fireflies flickered with light,\nHe yawned a big yawn and relaxed in the grass,\nAnd whispered a drowsy goodnight.",
+      "The silver moon shone on the starflower dell,\nTheir breathing grew steady and deep,\nWith all of the dinosaurs cuddled so close,\nThe valley was drifting to sleep."
+    ],
+    "rhyme_scheme": "ABCB",
+    "id": "2026-12-18-082750",
+    "date_raw": "2026-12-18",
+    "date": "Friday, December 18, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-18T08:27:50.275837",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Velvet Clover Hollow",
     "rhyme_scheme": "ABAB",
     "verses": [
