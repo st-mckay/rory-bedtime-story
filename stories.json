@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Silver Shell Cove",
+    "verses": [
+      "The tide on the water was rolling so slow,\nThe shore had a dreamy and silvery glow.\nAnd Rory was walking along through the sand,\nTo find a warm nook in the welcoming land.",
+      "High up in the shadows did Nia drift down,\nAbove the cool pebbles of purple and brown.\nThen Ricky came skipping along with delight,\nTo scatter smooth shells that were shining and white.",
+      "Then Tilly brought reeds from the edge of the bay,\nTo tuck in the sand at the end of the day.\nWhile Psittaco chirped as he landed so near,\nWith whispers of comfort for Rory to hear.",
+      "Now Benny knelt down by the bend of the shore,\nWhere breezes would blow on the water no more.\nHe rested his neck on the velvety ground,\nAnd hushed all the waves to a murmuring sound.",
+      "Then Rory stepped into the middle to curl,\nAs stars in the twilight began to unfurl.\nHe yawned at the ripples that lapped at his feet,\nWhile dreaming of journeys so quiet and sweet.",
+      "The cove was as calm as the ocean is deep,\nAs all of the dinos were falling asleep.\nThe stars in the sky gave a comforting gleam,\nAnd Rory rolled over to start his first dream."
+    ],
+    "rhyme_scheme": "AABB",
+    "id": "2026-12-19-082235",
+    "date_raw": "2026-12-19",
+    "date": "Saturday, December 19, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-19T08:22:35.704793",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Starflower Dell",
     "verses": [
       "The twilight came softly across the wide world,\nThe breeze in the valley was still,\nWhen Rory led everyone down to the dell,\nBeneath the great curve of the hill.",
