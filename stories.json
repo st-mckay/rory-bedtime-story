@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Silver Fern Haven",
+    "rhyme_scheme": "ABCB",
+    "verses": [
+      "The sun dipped away past the rim of the hill,\nThe shadows grew quiet and deep,\nAnd Rory stepped soft on the moss-covered path,\nTo guide all his friends off to sleep.",
+      "High over the trees, Nia drifted in flight,\nTo show where the silver ferns grow,\nShe tilted her wings as she landed in peace,\nBeside where the cool waters flow.",
+      "Ricky came bounding through bundles of grass,\nThen stopped with a slow, sleepy sigh,\nWhile Tilly brushed past with a comforting hum,\nBeneath the pale mist in the sky.",
+      "Now Benny knelt down by a wide willow trunk,\nTo shelter the nest from the breeze,\nHe rested his chin on a pillow of moss,\nBetween all the tall quiet trees.",
+      "Psittaco hopped on the tip of a leaf,\nAnd fluttered his feathers with care,\nHe snuggled in tight next to Tilly's warm side,\nAway from the chill evening air.",
+      "And Rory curled down in the heart of the ferns,\nBeneath the soft blanket of night,\nHe closed his tired eyes with a rumble of peace,\nAs stars sprinkled silver and light."
+    ],
+    "id": "2026-12-20-082149",
+    "date_raw": "2026-12-20",
+    "date": "Sunday, December 20, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-20T08:21:49.943495",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Silver Shell Cove",
     "verses": [
       "The tide on the water was rolling so slow,\nThe shore had a dreamy and silvery glow.\nAnd Rory was walking along through the sand,\nTo find a warm nook in the welcoming land.",
