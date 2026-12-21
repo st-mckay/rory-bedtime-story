@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Quiet Cedar Hill",
+    "rhyme_scheme": "ABAB",
+    "verses": [
+      "The sun tumbled down past the edge of the hill,\nThe forest was turning to blue,\nWhere Rory was standing so cozy and still,\nWhile petals were drinking the dew.",
+      "Then Benny leaned down with a welcoming sigh,\nAnd Tilly walked close to his side,\nThey watched as the twilight blew soft in the sky,\nWhere shadows were stretching so wide.",
+      "When Nia sailed down through the velvety air,\nShe tucked in her wings for some rest,\nAnd Ricky crept softly to settle right there,\nBeside her within the soft nest.",
+      "Then Psittaco chirped from a branch in the bark,\nA lullaby lovely and long,\nAs stars drifted into the quiet and dark,\nTo echo his sleepy sweet song.",
+      "Then Rory lay down with his head on the moss,\nHis tail curling round like a ring,\nThe wind made the needles of cedar-trees toss,\nWhile night began softly to sing.",
+      "The hill was all wrapped in a blanket of green,\nThe stars began softly to gleam,\nWhere Rory slept sound in the quiet serene,\nAnd drifted away in a dream."
+    ],
+    "id": "2026-12-21-082236",
+    "date_raw": "2026-12-21",
+    "date": "Monday, December 21, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-21T08:22:36.929420",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Silver Fern Haven",
     "rhyme_scheme": "ABCB",
     "verses": [
