@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Sleepy Driftwood Cove",
+    "verses": [
+      "The sun drifted down on the quiet blue cove,\nThe ocean was humming a song,\nAnd Rory stepped down on the warm silver sand,\nWhere shadows were stretching out long.",
+      "High up in the dusk, Nia guided the way,\nAnd circled on wings broad and light,\nShe showed them a hollow behind the tall dunes,\nTo rest through the velvety night.",
+      "Then Benny stepped softly and made a warm wall,\nTo keep out the chill of the breeze,\nWhile Ricky came dashing, then slowed to a stop,\nAs gentle as wind in the trees.",
+      "Now Tilly smoothed sand with a nod of her head,\nTo fashion a bed soft and deep,\nAnd Psittaco nestled in ribbon-dry grass,\nAlready beginning to sleep.",
+      "Then Rory curled down in the middle of all,\nAnd gave a big yawn to the sky,\nThe tide rolled in slowly to cushion the shore,\nAnd hummed a sweet, soft lullaby.",
+      "The darkness was warm as the night settled in,\nThe moon shed a comforting glow,\nNow Rory and all of his friends were asleep,\nWhere dreams began gently to flow."
+    ],
+    "rhyme_scheme": "ABCB",
+    "id": "2026-12-22-082544",
+    "date_raw": "2026-12-22",
+    "date": "Tuesday, December 22, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-22T08:25:44.167183",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Quiet Cedar Hill",
     "rhyme_scheme": "ABAB",
     "verses": [

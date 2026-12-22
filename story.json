@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Quiet Cedar Hill",
-  "rhyme_scheme": "ABAB",
+  "title": "Rory and the Sleepy Driftwood Cove",
   "verses": [
-    "The sun tumbled down past the edge of the hill,\nThe forest was turning to blue,\nWhere Rory was standing so cozy and still,\nWhile petals were drinking the dew.",
-    "Then Benny leaned down with a welcoming sigh,\nAnd Tilly walked close to his side,\nThey watched as the twilight blew soft in the sky,\nWhere shadows were stretching so wide.",
-    "When Nia sailed down through the velvety air,\nShe tucked in her wings for some rest,\nAnd Ricky crept softly to settle right there,\nBeside her within the soft nest.",
-    "Then Psittaco chirped from a branch in the bark,\nA lullaby lovely and long,\nAs stars drifted into the quiet and dark,\nTo echo his sleepy sweet song.",
-    "Then Rory lay down with his head on the moss,\nHis tail curling round like a ring,\nThe wind made the needles of cedar-trees toss,\nWhile night began softly to sing.",
-    "The hill was all wrapped in a blanket of green,\nThe stars began softly to gleam,\nWhere Rory slept sound in the quiet serene,\nAnd drifted away in a dream."
+    "The sun drifted down on the quiet blue cove,\nThe ocean was humming a song,\nAnd Rory stepped down on the warm silver sand,\nWhere shadows were stretching out long.",
+    "High up in the dusk, Nia guided the way,\nAnd circled on wings broad and light,\nShe showed them a hollow behind the tall dunes,\nTo rest through the velvety night.",
+    "Then Benny stepped softly and made a warm wall,\nTo keep out the chill of the breeze,\nWhile Ricky came dashing, then slowed to a stop,\nAs gentle as wind in the trees.",
+    "Now Tilly smoothed sand with a nod of her head,\nTo fashion a bed soft and deep,\nAnd Psittaco nestled in ribbon-dry grass,\nAlready beginning to sleep.",
+    "Then Rory curled down in the middle of all,\nAnd gave a big yawn to the sky,\nThe tide rolled in slowly to cushion the shore,\nAnd hummed a sweet, soft lullaby.",
+    "The darkness was warm as the night settled in,\nThe moon shed a comforting glow,\nNow Rory and all of his friends were asleep,\nWhere dreams began gently to flow."
   ],
-  "id": "2026-12-21-082236",
-  "date_raw": "2026-12-21",
-  "date": "Monday, December 21, 2026",
+  "rhyme_scheme": "ABCB",
+  "id": "2026-12-22-082544",
+  "date_raw": "2026-12-22",
+  "date": "Tuesday, December 22, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-21T08:22:36.929420",
+  "timestamp": "2026-12-22T08:25:44.167183",
   "model": "gemini-3.8-flash"
 }
