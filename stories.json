@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Velvet Moonlit Grove",
+    "verses": [
+      "The sun has gone down in a golden glow,\nIt is time for the dinosaurs moving so slow.\nRory walks out to the soft grassy hill,\nThe forest is quiet and perfectly still.",
+      "Tilly is waiting with eyes full of sleep,\nWhere shadows are long and the hollows are deep.\nBenny is resting his head on the ground,\nWithout making even a single small sound.",
+      "Ricky is done with his racing and play,\nHe hides all his treasures and tucks them away.\nNia descends from the clouds in the sky,\nWith wings folded neatly and sleepy eyes shy.",
+      "Psittaco chirps from a leaf in the shade,\nIn the heart of the beautiful velvet-soft glade.\nHe settles his head by the base of a tree,\nAs happy as any small creature can be.",
+      "Rory lays down on the moss that is deep,\nAnd calls to his friends for a long night of sleep.\nThey gather together in one cozy heap,\nWhile promises made are the ones that they keep.",
+      "The silver moon watches them drift off to rest,\nEach friend is so tired and feeling so blessed.\nThe stars twinkle down with a soft steady light,\nTo wish them all peace for the rest of the night."
+    ],
+    "rhyme_scheme": "AABB",
+    "id": "2026-12-23-082606",
+    "date_raw": "2026-12-23",
+    "date": "Wednesday, December 23, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-23T08:26:06.702460",
+    "model": "gemini-3.1-flash-lite"
+  },
+  {
     "title": "Rory and the Sleepy Driftwood Cove",
     "verses": [
       "The sun drifted down on the quiet blue cove,\nThe ocean was humming a song,\nAnd Rory stepped down on the warm silver sand,\nWhere shadows were stretching out long.",
