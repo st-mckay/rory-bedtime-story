@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Velvet Moonlit Grove",
+  "title": "Rory and the Crescent Cove",
+  "rhyme_scheme": "ABAB",
   "verses": [
-    "The sun has gone down in a golden glow,\nIt is time for the dinosaurs moving so slow.\nRory walks out to the soft grassy hill,\nThe forest is quiet and perfectly still.",
-    "Tilly is waiting with eyes full of sleep,\nWhere shadows are long and the hollows are deep.\nBenny is resting his head on the ground,\nWithout making even a single small sound.",
-    "Ricky is done with his racing and play,\nHe hides all his treasures and tucks them away.\nNia descends from the clouds in the sky,\nWith wings folded neatly and sleepy eyes shy.",
-    "Psittaco chirps from a leaf in the shade,\nIn the heart of the beautiful velvet-soft glade.\nHe settles his head by the base of a tree,\nAs happy as any small creature can be.",
-    "Rory lays down on the moss that is deep,\nAnd calls to his friends for a long night of sleep.\nThey gather together in one cozy heap,\nWhile promises made are the ones that they keep.",
-    "The silver moon watches them drift off to rest,\nEach friend is so tired and feeling so blessed.\nThe stars twinkle down with a soft steady light,\nTo wish them all peace for the rest of the night."
+    "The twilight was painting the shore in the bay,\nAs Rory walked down to the edge of the sea.\nThe breeze chased the shadows of daylight away,\nAnd whispered of dreams that were waiting to be.",
+    "Above them flew Nia on wings open wide,\nShe guided the friends to a hollow of sand.\nThen Tilly stepped close to the shimmering tide,\nTo welcome the nightfall that covered the land.",
+    "Now Ricky slowed down from his run down the slope,\nTo curl by a log where the breezes were light.\nWhile Psittaco chirped with a comforting hope,\nAnd wished every friend a serene little night.",
+    "Then Benny leaned low as he let out a sigh,\nHis heavy green tail made a warm, cozy mound.\nWhile Rory looked up at the stars in the sky,\nAnd listened to water that murmured around.",
+    "The waters were rocking in rhythms of blue,\nTo hush every creature that rested their head.\nA blanket of starlight was gentle and true,\nAnd tucked every dino right into their bed.",
+    "Now Rory was drowsy and ready for sleep,\nHe closed both his eyes in the hush of the cove.\nHis breathing was steady and slumber was deep,\nWrapped up in the peace of the dreams that they wove."
   ],
-  "rhyme_scheme": "AABB",
-  "id": "2026-12-23-082606",
-  "date_raw": "2026-12-23",
-  "date": "Wednesday, December 23, 2026",
+  "id": "2026-12-24-082431",
+  "date_raw": "2026-12-24",
+  "date": "Thursday, December 24, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-23T08:26:06.702460",
-  "model": "gemini-3.1-flash-lite"
+  "timestamp": "2026-12-24T08:24:31.296783",
+  "model": "gemini-3.8-flash"
 }

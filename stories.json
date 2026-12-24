@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Crescent Cove",
+    "rhyme_scheme": "ABAB",
+    "verses": [
+      "The twilight was painting the shore in the bay,\nAs Rory walked down to the edge of the sea.\nThe breeze chased the shadows of daylight away,\nAnd whispered of dreams that were waiting to be.",
+      "Above them flew Nia on wings open wide,\nShe guided the friends to a hollow of sand.\nThen Tilly stepped close to the shimmering tide,\nTo welcome the nightfall that covered the land.",
+      "Now Ricky slowed down from his run down the slope,\nTo curl by a log where the breezes were light.\nWhile Psittaco chirped with a comforting hope,\nAnd wished every friend a serene little night.",
+      "Then Benny leaned low as he let out a sigh,\nHis heavy green tail made a warm, cozy mound.\nWhile Rory looked up at the stars in the sky,\nAnd listened to water that murmured around.",
+      "The waters were rocking in rhythms of blue,\nTo hush every creature that rested their head.\nA blanket of starlight was gentle and true,\nAnd tucked every dino right into their bed.",
+      "Now Rory was drowsy and ready for sleep,\nHe closed both his eyes in the hush of the cove.\nHis breathing was steady and slumber was deep,\nWrapped up in the peace of the dreams that they wove."
+    ],
+    "id": "2026-12-24-082431",
+    "date_raw": "2026-12-24",
+    "date": "Thursday, December 24, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-24T08:24:31.296783",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Velvet Moonlit Grove",
     "verses": [
       "The sun has gone down in a golden glow,\nIt is time for the dinosaurs moving so slow.\nRory walks out to the soft grassy hill,\nThe forest is quiet and perfectly still.",
