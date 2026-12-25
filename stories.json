@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Starry Blossom Trail",
+    "verses": [
+      "The purple night began to fall,\nAbove the sleeping forest tall.\nAnd Rory walked with quiet feet,\nAcross the grass so soft and sweet.",
+      "And Nia drifted from the sky,\nTo watch the silver clouds go by.\nWhile Ricky found a clover bend,\nTo wait for every sleepy friend.",
+      "Then Tilly smoothed the fragrant ground,\nWithout a single rustling sound.\nAnd Psittaco tucked in his wings,\nTo hear the song the cricket sings.",
+      "And Benny laid his heavy head,\nUpon the mossy clover bed.\nHe hummed a rhythm low and deep,\nTo help the valley fall asleep.",
+      "Then Rory gave a gentle yawn,\nTo rest until the golden dawn.\nHe tucked his chin and snuggled tight,\nBeneath the cozy silver light.",
+      "The blossoms swayed in evening air,\nWith peaceful slumber everywhere.\nThe starry world was still and deep,\nAs all the friends were fast asleep."
+    ],
+    "rhyme_scheme": "AABB",
+    "id": "2026-12-25-082404",
+    "date_raw": "2026-12-25",
+    "date": "Friday, December 25, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-25T08:24:04.522837",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Crescent Cove",
     "rhyme_scheme": "ABAB",
     "verses": [
