@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Starry Blossom Trail",
+  "title": "Rory and the Starry Amber Cove",
   "verses": [
-    "The purple night began to fall,\nAbove the sleeping forest tall.\nAnd Rory walked with quiet feet,\nAcross the grass so soft and sweet.",
-    "And Nia drifted from the sky,\nTo watch the silver clouds go by.\nWhile Ricky found a clover bend,\nTo wait for every sleepy friend.",
-    "Then Tilly smoothed the fragrant ground,\nWithout a single rustling sound.\nAnd Psittaco tucked in his wings,\nTo hear the song the cricket sings.",
-    "And Benny laid his heavy head,\nUpon the mossy clover bed.\nHe hummed a rhythm low and deep,\nTo help the valley fall asleep.",
-    "Then Rory gave a gentle yawn,\nTo rest until the golden dawn.\nHe tucked his chin and snuggled tight,\nBeneath the cozy silver light.",
-    "The blossoms swayed in evening air,\nWith peaceful slumber everywhere.\nThe starry world was still and deep,\nAs all the friends were fast asleep."
+    "The sun tucked away all its ribbons of gold,\nAs evening rolled over the land,\nAnd Rory walked down to the edge of the cove,\nWhere gentle waves brushed on the sand.",
+    "Then Nia swooped down from the purpling sky,\nTo look for a place they could stay,\nWhile Psittaco nestled in needles of pine,\nTo whisper goodbye to the day.",
+    "And Ricky stopped dashing and sat by the reeds,\nFor trotting had made his feet slow,\nWhile Tilly arranged a soft cushion of moss,\nWhere lanterns of fireflies glow.",
+    "Then Benny stepped down with a comforting sigh,\nAnd rested his chin on the ground,\nHe sheltered the cove from the murmuring wind,\nWhere nothing could make a loud sound.",
+    "Then Rory curled into the midst of the nest,\nAnd looked at the stars shining high,\nWhile sleepy waves hummed on the stones of the cove,\nBeneath the warm blanket of sky.",
+    "Each heavy eye closed as the evening grew still,\nThe water was quiet and deep,\nThe dinosaurs rested together as one,\nAnd drifted away into sleep."
   ],
-  "rhyme_scheme": "AABB",
-  "id": "2026-12-25-082404",
-  "date_raw": "2026-12-25",
-  "date": "Friday, December 25, 2026",
+  "rhyme_scheme": "ABCB",
+  "id": "2026-12-26-082605",
+  "date_raw": "2026-12-26",
+  "date": "Saturday, December 26, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-25T08:24:04.522837",
+  "timestamp": "2026-12-26T08:26:05.771353",
   "model": "gemini-3.8-flash"
 }
