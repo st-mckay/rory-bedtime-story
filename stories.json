@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Clover Crest Hill",
+    "rhyme_scheme": "AABB",
+    "verses": [
+      "The sun drifted down past the edge of the hill,\nAnd all of the valleys were peaceful and still.\nNow Rory stepped softly where shadows were long,\nWhile riverbeds whispered a drowsy sweet song.",
+      "Then Nia came gliding on wings wide and slow,\nTo circle the blankets of clover below.\nAnd Ricky came tumbling with hops in his stride,\nThen happily skidded to sit by her side.",
+      "Now Tilly swept forward to gather the sweet,\nSoft petals of clover around at their feet.\nAnd Psittaco tucked in his feathers so bright,\nTo welcome the hush of the velvety night.",
+      "Then Benny knelt down on the comforting ground,\nWithout making even a whisper of sound.\nAnd Rory curled under his neck with a sigh,\nTo look at the moon floating up in the sky.",
+      "A delicate breeze drifted over the trees,\nAnd rustled the branches with comforting ease.\nThe fireflies flickered with magical gleam,\nTo open the door to a beautiful dream.",
+      "The meadow was wrapped in a blanket of blue,\nAll damp with the cool of the evening dew.\nThen Rory relaxed with a breath slow and deep,\nAs all of his dinosaur friends went to sleep."
+    ],
+    "id": "2026-12-27-082549",
+    "date_raw": "2026-12-27",
+    "date": "Sunday, December 27, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-27T08:25:49.147551",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Starry Amber Cove",
     "verses": [
       "The sun tucked away all its ribbons of gold,\nAs evening rolled over the land,\nAnd Rory walked down to the edge of the cove,\nWhere gentle waves brushed on the sand.",
