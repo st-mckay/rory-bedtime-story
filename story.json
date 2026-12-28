@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Clover Crest Hill",
-  "rhyme_scheme": "AABB",
+  "title": "Rory and the Starry Clover Hill",
   "verses": [
-    "The sun drifted down past the edge of the hill,\nAnd all of the valleys were peaceful and still.\nNow Rory stepped softly where shadows were long,\nWhile riverbeds whispered a drowsy sweet song.",
-    "Then Nia came gliding on wings wide and slow,\nTo circle the blankets of clover below.\nAnd Ricky came tumbling with hops in his stride,\nThen happily skidded to sit by her side.",
-    "Now Tilly swept forward to gather the sweet,\nSoft petals of clover around at their feet.\nAnd Psittaco tucked in his feathers so bright,\nTo welcome the hush of the velvety night.",
-    "Then Benny knelt down on the comforting ground,\nWithout making even a whisper of sound.\nAnd Rory curled under his neck with a sigh,\nTo look at the moon floating up in the sky.",
-    "A delicate breeze drifted over the trees,\nAnd rustled the branches with comforting ease.\nThe fireflies flickered with magical gleam,\nTo open the door to a beautiful dream.",
-    "The meadow was wrapped in a blanket of blue,\nAll damp with the cool of the evening dew.\nThen Rory relaxed with a breath slow and deep,\nAs all of his dinosaur friends went to sleep."
+    "The twilight had settled across the wide ridge,\nWhere breezes were fragrant and still,\nAnd Rory walked up with a soft, steady stride,\nTo rest on the top of the hill.",
+    "High over the treetops came Nia on wing,\nTo circle the purple-tinged sky,\nWhile Benny leaned down in the tall wavy grass,\nAs twilight went wandering by.",
+    "Then Tilly smoothed patches of clover and moss,\nTo cushion the earth for the night,\nWhile Ricky came bounding and skidded to rest,\nBeside her in silvery light.",
+    "Now Psittaco chirped as he cuddled right down,\nWhere blossoms were starting to glow,\nAnd Rory breathed out with a satisfied hum,\nHis heavy breath steady and slow.",
+    "The stars sparkled over the slumbering peaks,\nAnd silver fell over the stone,\nAs Benny and Tilly lay safe by the trees,\nAnd nobody rested alone.",
+    "The fireflies danced on the rim of the dark,\nA lullaby quiet and deep,\nWhile Rory curled close in the clover with friends,\nAnd softly surrendered to sleep."
   ],
-  "id": "2026-12-27-082549",
-  "date_raw": "2026-12-27",
-  "date": "Sunday, December 27, 2026",
+  "rhyme_scheme": "ABCB",
+  "id": "2026-12-28-082318",
+  "date_raw": "2026-12-28",
+  "date": "Monday, December 28, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-27T08:25:49.147551",
+  "timestamp": "2026-12-28T08:23:18.767239",
   "model": "gemini-3.8-flash"
 }
