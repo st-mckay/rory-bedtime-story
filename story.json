@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Starry Clover Hill",
+  "title": "Rory and the Starry Willow Grove",
   "verses": [
-    "The twilight had settled across the wide ridge,\nWhere breezes were fragrant and still,\nAnd Rory walked up with a soft, steady stride,\nTo rest on the top of the hill.",
-    "High over the treetops came Nia on wing,\nTo circle the purple-tinged sky,\nWhile Benny leaned down in the tall wavy grass,\nAs twilight went wandering by.",
-    "Then Tilly smoothed patches of clover and moss,\nTo cushion the earth for the night,\nWhile Ricky came bounding and skidded to rest,\nBeside her in silvery light.",
-    "Now Psittaco chirped as he cuddled right down,\nWhere blossoms were starting to glow,\nAnd Rory breathed out with a satisfied hum,\nHis heavy breath steady and slow.",
-    "The stars sparkled over the slumbering peaks,\nAnd silver fell over the stone,\nAs Benny and Tilly lay safe by the trees,\nAnd nobody rested alone.",
-    "The fireflies danced on the rim of the dark,\nA lullaby quiet and deep,\nWhile Rory curled close in the clover with friends,\nAnd softly surrendered to sleep."
+    "The sun has gone to hide its head,\nIt is the time to go to bed.\nNow Rory finds a cozy spot,\nBeneath the leaves so cool and not.",
+    "Then Tilly walks across the floor,\nTo rest beside the forest door.\nAnd Benny settles on the ground,\nWithout a single noisy sound.",
+    "Now Ricky stops his jump and play,\nTo end the busy, happy day.\nHe curls his tail up in a ring,\nTo hear the quiet crickets sing.",
+    "Above the trees where shadows creep,\nNia glides to fall asleep.\nShe folds her wings so wide and long,\nTo hum a soft and sleepy song.",
+    "Psittaco finds a leaf to keep,\nWhile all the friends prepare to sleep.\nHe tucks his beak inside his chest,\nTo join the others in their rest.",
+    "The moon is shining bright and high,\nAcross the velvet midnight sky.\nWith Rory safe and tucked away,\nWe dream until the light of day."
   ],
-  "rhyme_scheme": "ABCB",
-  "id": "2026-12-28-082318",
-  "date_raw": "2026-12-28",
-  "date": "Monday, December 28, 2026",
+  "rhyme_scheme": "AABB",
+  "id": "2026-12-29-082458",
+  "date_raw": "2026-12-29",
+  "date": "Tuesday, December 29, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-28T08:23:18.767239",
-  "model": "gemini-3.8-flash"
+  "timestamp": "2026-12-29T08:24:58.420410",
+  "model": "gemini-3.1-flash-lite"
 }
