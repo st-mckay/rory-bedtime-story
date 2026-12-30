@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Velvet Clover Cove",
+    "rhyme_scheme": "ABAB",
+    "verses": [
+      "The golden sun sank past the crest of the hill,\nWhile dusk painted violet across the wide sky.\nThen Rory walked gently where breezes were still,\nAnd sighed as the sleepy night whispered goodbye.",
+      "High over the branches did Nia take flight,\nTo guide all her friends to a valley below.\nNow Ricky was yawning beneath the soft light,\nHis bouncy feet turning so peaceful and slow.",
+      "Then Benny knelt down in the clover so deep,\nAs Tilly sank into the soft mossy ground,\nThey cuddled together preparing for sleep,\nWhile night hushed the valley without any sound.",
+      "Then Psittaco settled right into a nest,\nTucked under the curve of a welcoming wing,\nWhile Rory stretched out for a wonderful rest,\nContent with the lullaby night had to sing.",
+      "A gentle mist rose on a whisper of breeze,\nWhile starlight flowed down in a silvery beam,\nIt drifted between all the leaves on the trees,\nTo wrap all the valley in one cozy dream.",
+      "Now Rory let eyelids fall gently and close,\nWhile moonlight fell over his slumbering head,\nAs softly the friends slipped away to a doze,\nAll safe in the clover that made them a bed."
+    ],
+    "id": "2026-12-30-082424",
+    "date_raw": "2026-12-30",
+    "date": "Wednesday, December 30, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-30T08:24:24.403523",
+    "model": "gemini-3.8-flash"
+  },
+  {
     "title": "Rory and the Starry Willow Grove",
     "verses": [
       "The sun has gone to hide its head,\nIt is the time to go to bed.\nNow Rory finds a cozy spot,\nBeneath the leaves so cool and not.",

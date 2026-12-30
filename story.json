@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Starry Willow Grove",
+  "title": "Rory and the Velvet Clover Cove",
+  "rhyme_scheme": "ABAB",
   "verses": [
-    "The sun has gone to hide its head,\nIt is the time to go to bed.\nNow Rory finds a cozy spot,\nBeneath the leaves so cool and not.",
-    "Then Tilly walks across the floor,\nTo rest beside the forest door.\nAnd Benny settles on the ground,\nWithout a single noisy sound.",
-    "Now Ricky stops his jump and play,\nTo end the busy, happy day.\nHe curls his tail up in a ring,\nTo hear the quiet crickets sing.",
-    "Above the trees where shadows creep,\nNia glides to fall asleep.\nShe folds her wings so wide and long,\nTo hum a soft and sleepy song.",
-    "Psittaco finds a leaf to keep,\nWhile all the friends prepare to sleep.\nHe tucks his beak inside his chest,\nTo join the others in their rest.",
-    "The moon is shining bright and high,\nAcross the velvet midnight sky.\nWith Rory safe and tucked away,\nWe dream until the light of day."
+    "The golden sun sank past the crest of the hill,\nWhile dusk painted violet across the wide sky.\nThen Rory walked gently where breezes were still,\nAnd sighed as the sleepy night whispered goodbye.",
+    "High over the branches did Nia take flight,\nTo guide all her friends to a valley below.\nNow Ricky was yawning beneath the soft light,\nHis bouncy feet turning so peaceful and slow.",
+    "Then Benny knelt down in the clover so deep,\nAs Tilly sank into the soft mossy ground,\nThey cuddled together preparing for sleep,\nWhile night hushed the valley without any sound.",
+    "Then Psittaco settled right into a nest,\nTucked under the curve of a welcoming wing,\nWhile Rory stretched out for a wonderful rest,\nContent with the lullaby night had to sing.",
+    "A gentle mist rose on a whisper of breeze,\nWhile starlight flowed down in a silvery beam,\nIt drifted between all the leaves on the trees,\nTo wrap all the valley in one cozy dream.",
+    "Now Rory let eyelids fall gently and close,\nWhile moonlight fell over his slumbering head,\nAs softly the friends slipped away to a doze,\nAll safe in the clover that made them a bed."
   ],
-  "rhyme_scheme": "AABB",
-  "id": "2026-12-29-082458",
-  "date_raw": "2026-12-29",
-  "date": "Tuesday, December 29, 2026",
+  "id": "2026-12-30-082424",
+  "date_raw": "2026-12-30",
+  "date": "Wednesday, December 30, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-29T08:24:58.420410",
-  "model": "gemini-3.1-flash-lite"
+  "timestamp": "2026-12-30T08:24:24.403523",
+  "model": "gemini-3.8-flash"
 }
