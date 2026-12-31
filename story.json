@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Velvet Clover Cove",
-  "rhyme_scheme": "ABAB",
+  "title": "Rory and the Starry Feather Ridge",
+  "rhyme_scheme": "ABCB",
   "verses": [
-    "The golden sun sank past the crest of the hill,\nWhile dusk painted violet across the wide sky.\nThen Rory walked gently where breezes were still,\nAnd sighed as the sleepy night whispered goodbye.",
-    "High over the branches did Nia take flight,\nTo guide all her friends to a valley below.\nNow Ricky was yawning beneath the soft light,\nHis bouncy feet turning so peaceful and slow.",
-    "Then Benny knelt down in the clover so deep,\nAs Tilly sank into the soft mossy ground,\nThey cuddled together preparing for sleep,\nWhile night hushed the valley without any sound.",
-    "Then Psittaco settled right into a nest,\nTucked under the curve of a welcoming wing,\nWhile Rory stretched out for a wonderful rest,\nContent with the lullaby night had to sing.",
-    "A gentle mist rose on a whisper of breeze,\nWhile starlight flowed down in a silvery beam,\nIt drifted between all the leaves on the trees,\nTo wrap all the valley in one cozy dream.",
-    "Now Rory let eyelids fall gently and close,\nWhile moonlight fell over his slumbering head,\nAs softly the friends slipped away to a doze,\nAll safe in the clover that made them a bed."
+    "The moon floated up in the sleepy blue sky,\nAnd threw down a soft silver light,\nWhere Rory walked slowly across the tall grass,\nTo welcome the quiet of night.",
+    "Then Tilly came over to sit by a rock,\nAnd Benny gave out a long sigh,\nWhile Ricky curled up on a pillow of moss,\nAs fireflies drifted right by.",
+    "High up in the shadows flew Nia above,\nTo watch as the dark shadows grew,\nAnd Psittaco chirped from a nest in the leaves,\nAll wet with the cold evening dew.",
+    "The gentle breeze blew through the soft canopy,\nA song that was soothing and slow,\nAnd Rory stretched out on the cozy warm ground,\nTo watch as the stars start to glow.",
+    "Then Benny leaned down with his nose in the fern,\nAnd Tilly closed both of her eyes,\nWhile Psittaco snuggled in Nia's soft wing,\nBeneath the dark midnight-blue skies.",
+    "The little stars twinkled so brightly above,\nTo shine on the valley so deep,\nWhere Rory tucked in for a wonderful night,\nAnd quietly drifted to sleep."
   ],
-  "id": "2026-12-30-082424",
-  "date_raw": "2026-12-30",
-  "date": "Wednesday, December 30, 2026",
+  "id": "2026-12-31-082250",
+  "date_raw": "2026-12-31",
+  "date": "Thursday, December 31, 2026",
   "month_group": "Dec-26",
-  "timestamp": "2026-12-30T08:24:24.403523",
-  "model": "gemini-3.8-flash"
+  "timestamp": "2026-12-31T08:22:50.098169",
+  "model": "gemini-3.5-flash"
 }

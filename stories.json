@@ -1,5 +1,23 @@
 [
   {
+    "title": "Rory and the Starry Feather Ridge",
+    "rhyme_scheme": "ABCB",
+    "verses": [
+      "The moon floated up in the sleepy blue sky,\nAnd threw down a soft silver light,\nWhere Rory walked slowly across the tall grass,\nTo welcome the quiet of night.",
+      "Then Tilly came over to sit by a rock,\nAnd Benny gave out a long sigh,\nWhile Ricky curled up on a pillow of moss,\nAs fireflies drifted right by.",
+      "High up in the shadows flew Nia above,\nTo watch as the dark shadows grew,\nAnd Psittaco chirped from a nest in the leaves,\nAll wet with the cold evening dew.",
+      "The gentle breeze blew through the soft canopy,\nA song that was soothing and slow,\nAnd Rory stretched out on the cozy warm ground,\nTo watch as the stars start to glow.",
+      "Then Benny leaned down with his nose in the fern,\nAnd Tilly closed both of her eyes,\nWhile Psittaco snuggled in Nia's soft wing,\nBeneath the dark midnight-blue skies.",
+      "The little stars twinkled so brightly above,\nTo shine on the valley so deep,\nWhere Rory tucked in for a wonderful night,\nAnd quietly drifted to sleep."
+    ],
+    "id": "2026-12-31-082250",
+    "date_raw": "2026-12-31",
+    "date": "Thursday, December 31, 2026",
+    "month_group": "Dec-26",
+    "timestamp": "2026-12-31T08:22:50.098169",
+    "model": "gemini-3.5-flash"
+  },
+  {
     "title": "Rory and the Velvet Clover Cove",
     "rhyme_scheme": "ABAB",
     "verses": [
