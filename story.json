@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Starry Feather Ridge",
-  "rhyme_scheme": "ABCB",
+  "title": "Rory and the Lantern Blossom Pond",
+  "rhyme_scheme": "ABAB",
   "verses": [
-    "The moon floated up in the sleepy blue sky,\nAnd threw down a soft silver light,\nWhere Rory walked slowly across the tall grass,\nTo welcome the quiet of night.",
-    "Then Tilly came over to sit by a rock,\nAnd Benny gave out a long sigh,\nWhile Ricky curled up on a pillow of moss,\nAs fireflies drifted right by.",
-    "High up in the shadows flew Nia above,\nTo watch as the dark shadows grew,\nAnd Psittaco chirped from a nest in the leaves,\nAll wet with the cold evening dew.",
-    "The gentle breeze blew through the soft canopy,\nA song that was soothing and slow,\nAnd Rory stretched out on the cozy warm ground,\nTo watch as the stars start to glow.",
-    "Then Benny leaned down with his nose in the fern,\nAnd Tilly closed both of her eyes,\nWhile Psittaco snuggled in Nia's soft wing,\nBeneath the dark midnight-blue skies.",
-    "The little stars twinkled so brightly above,\nTo shine on the valley so deep,\nWhere Rory tucked in for a wonderful night,\nAnd quietly drifted to sleep."
+    "The lantern blossoms start to glow,\nAcross the sleepy nighttime lake,\nWhere quiet waters softly flow,\nBefore the bedtime stars awake.",
+    "Now Rory steps along the shore,\nWhile Ricky curls up in the grass,\nHigh up above, see Nia soar,\nTo watch the gentle ripples pass.",
+    "Here Tilly sits beside a tree,\nAnd Benny settles in the deep,\nAs cozy as a bug can be,\nThey both get ready now for sleep.",
+    "Now Psittaco finds one warm leaf,\nTo hide within a leafy fold,\nAway from any fuss or grief,\nAway from night winds soft and cold.",
+    "Now Rory lets out one big sigh,\nAnd closes up his sleepy eyes,\nWhile silver moonbeams travel high,\nAcross the quiet bedtime skies.",
+    "The glowing blossoms dim their light,\nThe forest cuddles down to rest,\nGoodnight to all the friends tonight,\nWrapped cozy in their bedtime nest."
   ],
-  "id": "2026-12-31-082250",
-  "date_raw": "2026-12-31",
-  "date": "Thursday, December 31, 2026",
-  "month_group": "Dec-26",
-  "timestamp": "2026-12-31T08:22:50.098169",
+  "id": "2027-01-01-082131",
+  "date_raw": "2027-01-01",
+  "date": "Friday, January 01, 2027",
+  "month_group": "Jan-27",
+  "timestamp": "2027-01-01T08:21:31.177700",
   "model": "gemini-3.5-flash"
 }
