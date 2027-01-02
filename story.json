@@ -1,18 +1,18 @@
 {
-  "title": "Rory and the Lantern Blossom Pond",
-  "rhyme_scheme": "ABAB",
+  "title": "Rory and the Quiet Clover Bay",
+  "rhyme_scheme": "ABCB",
   "verses": [
-    "The lantern blossoms start to glow,\nAcross the sleepy nighttime lake,\nWhere quiet waters softly flow,\nBefore the bedtime stars awake.",
-    "Now Rory steps along the shore,\nWhile Ricky curls up in the grass,\nHigh up above, see Nia soar,\nTo watch the gentle ripples pass.",
-    "Here Tilly sits beside a tree,\nAnd Benny settles in the deep,\nAs cozy as a bug can be,\nThey both get ready now for sleep.",
-    "Now Psittaco finds one warm leaf,\nTo hide within a leafy fold,\nAway from any fuss or grief,\nAway from night winds soft and cold.",
-    "Now Rory lets out one big sigh,\nAnd closes up his sleepy eyes,\nWhile silver moonbeams travel high,\nAcross the quiet bedtime skies.",
-    "The glowing blossoms dim their light,\nThe forest cuddles down to rest,\nGoodnight to all the friends tonight,\nWrapped cozy in their bedtime nest."
+    "The sun dipped low behind the hill,\nThe dusk began to fall,\nWhile Rory led along the path,\nA bedtime trail for all.",
+    "High up above the quiet pines,\nNia sailed upon the breeze,\nWhile Ricky tiptoed through the grass,\nBeneath the sheltering trees.",
+    "Then Benny stepped with heavy thuds,\nAcross the sandy shore,\nAnd Tilly smoothed the silver reeds,\nTo make a cozy floor.",
+    "Then Psittaco tucked in his wings,\nTo slumber on a vine,\nWhile Rory watched the evening stars,\nBegin to blink and shine.",
+    "The cool night air blew soft and sweet,\nAcross the quiet bay,\nAs Rory curled beside his friends,\nTo dream till break of day.",
+    "The silver moon is shining down,\nTo watch them as they sleep,\nWhile Rory dreams of peaceful skies,\nIn slumber soft and deep."
   ],
-  "id": "2027-01-01-082131",
-  "date_raw": "2027-01-01",
-  "date": "Friday, January 01, 2027",
+  "id": "2027-01-02-082138",
+  "date_raw": "2027-01-02",
+  "date": "Saturday, January 02, 2027",
   "month_group": "Jan-27",
-  "timestamp": "2027-01-01T08:21:31.177700",
-  "model": "gemini-3.5-flash"
+  "timestamp": "2027-01-02T08:21:38.726183",
+  "model": "gemini-3.8-flash"
 }
